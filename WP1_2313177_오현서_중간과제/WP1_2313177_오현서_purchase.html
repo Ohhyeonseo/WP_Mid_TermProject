@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Purchase Page</title>
+    <script
+      src="https://kit.fontawesome.com/46391d0bbf.js"
+      crossorigin="anonymous"
+    ></script>
+    <link rel="stylesheet" href="WP1_2313177_오현서.css" />
+  </head>
+  <body>
+    <!--메뉴바-->
+    <nav class="navbar">
+      <img src="./2313177_weblogo.png" class="logo" />
+      <div class="menu_bar">
+        <ul class="menu">
+          <li class="menu_items">
+            <a href="./WP1_2313177_오현서_main.html">Artist</a>
+          </li>
+          <li class="menu_items">
+            <a href="#products">Products</a>
+          </li>
+          <li class="menu_items"><a href="#">About</a></li>
+        </ul>
+      </div>
+
+      <div class="icon">
+        <i class="fa-regular fa-id-card" id="Eicon1"></i>
+        <i class="fa-regular fa-user" id="Eicon2"></i>
+        <i class="fa-solid fa-cart-shopping" id="Eicon3"></i>
+      </div>
+    </nav>
+
+    <!--상품-->
+    <div class="purchase">
+      <!--상품 사진-->
+      <div class="pro_container">
+        <img id="Pimg" src="./2313177_product.jpg" />
+      </div>
+
+      <!--상품 정보-->
+      <div class="pur_detail">
+        <!--점선 윗 부분-->
+        <div class="top_detail">
+          <a id="artist_name"
+            >NCT WISH <i class="fa-solid fa-chevron-right"></i
+          ></a>
+          <h3 id="Product_name">OFFICIAL FANLIGHT</h3>
+          <h3 class="price">&#8361; 45,000</h3>
+          <div class="pur_icon">
+            <i class="fa-solid fa-cart-shopping" id="Eicon3"></i>
+            <i class="fa-regular fa-heart"></i>
+          </div>
+          <hr id="dotted_line" />
+        </div>
+        <!--점선 아랫 부분-->
+        <div class="bottom_detail">
+          <a id="Product_name">OFFICIAL FANLIGHT</a>
+          <div class="pur_count">
+            <div class="left_items">
+              <table>
+                <tr>
+                  <td><i class="fa-solid fa-minus"></i></td>
+                  <td><a id="count_box">2</a></td>
+                  <td><i class="fa-solid fa-plus"></i></td>
+                </tr>
+              </table>
+            </div>
+            <a id="total_price">&#8361; 90,000</a>
+          </div>
+          <div class="pur_notice">
+            ※ 해당 상품은 개봉 후 교환/환불이 어렵습니다.
+          </div>
+
+          <div class="pur_info">
+            <a id="Total">Total : </a>
+            <div id="total_pur">
+              <a>&#8361; 90,000</a>
+              <a id="pro_num">(n개)</a>
+            </div>
+          </div>
+
+          <div class="pur_btn">
+            <button id="cart">CART</button>
+            <button id="buynow">BUY NOW</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <hr id="cut" />
+    <div class="sub_detail">
+      <nav class="d_nav">
+        <a href="#sd_img_container">Details</a>
+        <a href="#reviews">Review</a>
+        <a href="#qna">상품 문의</a>
+      </nav>
+
+      <div class="sd_img_container" id="sd_img_container">
+        <h3>Detail</h3>
+        <img src="./2313177_pd1.png" class="Pd_img" />
+
+        <div class="Pd_img">
+          <img src="./2313177_pd2.png" class="sub_pdimg t1" />
+          <img src="./2313177_pd3.png" class="sub_pdimg t2" />
+        </div>
+        <hr id="use_line" />
+        <img src="./2313177_pd4.png" class="Pd_img" id="p3" />
+
+        <div class="use_text">
+          <h3>건전지 삽입 및 교체</h3>
+          <a
+            >※ 건전지가 저전압일 경우 전원이 자동으로 차단되오니 새 건전지로
+            교체 바랍니다.</a
+          >
+        </div>
+        <img src="./2313177_pd5.jpg" class="Pd_img" id="p3" />
+      </div>
+
+      <div class="Review" id="reviews">
+        <div class="re_ani_contain">
+          <div class="re r1">
+            <div class="circle">
+              <i class="fa-regular fa-user" id="re_profile"></i>
+            </div>
+            <a id="re_text">탄탄해요</a>
+            <a id="star">⭐5</a>
+          </div>
+
+          <div class="re r2">
+            <div class="circle">
+              <i class="fa-regular fa-user" id="re_profile"></i>
+            </div>
+            <a id="re_text">비싸요</a>
+            <a id="star">⭐1</a>
+          </div>
+
+          <div class="re r3">
+            <div class="circle">
+              <i class="fa-regular fa-user" id="re_profile"></i>
+            </div>
+            <a id="re_text">포카 넣어주세요</a>
+            <a id="star">⭐2</a>
+          </div>
+
+          <div class="re r4">
+            <div class="circle">
+              <i class="fa-regular fa-user" id="re_profile"></i>
+            </div>
+            <a id="re_text">발광이 잘돼요</a>
+            <a id="star">⭐4</a>
+          </div>
+
+          <div class="re r1">
+            <div class="circle">
+              <i class="fa-regular fa-user" id="re_profile"></i>
+            </div>
+            <a id="re_text">탄탄해요</a>
+            <a id="star">⭐5</a>
+          </div>
+
+          <div class="re r2">
+            <div class="circle">
+              <i class="fa-regular fa-user" id="re_profile"></i>
+            </div>
+            <a id="re_text">비싸요</a>
+            <a id="star">⭐1</a>
+          </div>
+
+          <div class="re r3">
+            <div class="circle">
+              <i class="fa-regular fa-user" id="re_profile"></i>
+            </div>
+            <a id="re_text">포카 넣어주세요</a>
+            <a id="star">⭐2</a>
+          </div>
+
+          <div class="re r4">
+            <div class="circle">
+              <i class="fa-regular fa-user" id="re_profile"></i>
+            </div>
+            <a id="re_text">발광이 잘돼요</a>
+            <a id="star">⭐4</a>
+          </div>
+
+          <div class="re r1">
+            <div class="circle">
+              <i class="fa-regular fa-user" id="re_profile"></i>
+            </div>
+            <a id="re_text">탄탄해요</a>
+            <a id="star">⭐5</a>
+          </div>
+
+          <div class="re r2">
+            <div class="circle">
+              <i class="fa-regular fa-user" id="re_profile"></i>
+            </div>
+            <a id="re_text">잘깨질 것 같아요</a>
+            <a id="star">⭐1</a>
+          </div>
+
+          <div class="re r3">
+            <div class="circle">
+              <i class="fa-regular fa-user" id="re_profile"></i>
+            </div>
+            <a id="re_text">포카 넣어주세요</a>
+            <a id="star">⭐2</a>
+          </div>
+
+          <div class="re r4">
+            <div class="circle">
+              <i class="fa-regular fa-user" id="re_profile"></i>
+            </div>
+            <a id="re_text">연동이 안돼요</a>
+            <a id="star">⭐3</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="QnA" id="qna">
+        <h3>Q&A</h3>
+        <table class="qna_table">
+          <tr id="qa">
+            <td>Num</td>
+            <td>Content</td>
+            <td>문의현황</td>
+            <td>날짜</td>
+          </tr>
+
+          <tr class="qnacont">
+            <td>01</td>
+            <td id="qcontent">
+              <i class="fa-solid fa-lock"></i> 비밀 게시글입니다.
+            </td>
+            <td id="answer_yes">답변 완료</td>
+            <td>2024-04-01</td>
+          </tr>
+
+          <tr class="qnacont">
+            <td>02</td>
+            <td id="qcontent">배송 관련 문의 드립니다.</td>
+            <td id="answer_yes">답변 완료</td>
+            <td>2024-05-03</td>
+          </tr>
+
+          <tr class="qnacont">
+            <td>03</td>
+            <td id="qcontent">파손상품 환불 문의 드립니다.</td>
+            <td id="answer_yes">답변 완료</td>
+            <td>2024-05-07</td>
+          </tr>
+
+          <tr class="qnacont">
+            <td>04</td>
+            <td id="qcontent">
+              <i class="fa-solid fa-lock"></i> 비밀 게시글입니다.
+            </td>
+            <td id="answer_no">답변 대기중</td>
+            <td>2024-11-26</td>
+          </tr>
+
+          <tr class="qnacont">
+            <td>05</td>
+            <td id="qcontent">주문 취소 문의 드립니다.</td>
+            <td id="answer_no">답변 대기중</td>
+            <td>2024-12-23</td>
+          </tr>
+          <tr class="qnacont">
+            <td colspan="4">
+              <button id="writeq">
+                <i class="fa-solid fa-plus"></i> &nbsp;<a>문의 작성하기</a>
+              </button>
+            </td>
+          </tr>
+        </table>
+      </div>
+    </div>
+    <footer>
+      <p>Made. 오현서 2313177</p>
+      <p>Email : hyeonseo7643@sookymyung.ac.kr</p>
+    </footer>
+  </body>
+</html>
